@@ -1,7 +1,7 @@
 
 name: Build Samyar VPN Android
 
-"on":
+on:
   workflow_dispatch:
   push:
     paths:
