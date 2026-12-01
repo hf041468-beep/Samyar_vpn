@@ -1,6 +1,7 @@
+
 name: Build Samyar VPN Android
 
-on:
+"on":
   workflow_dispatch:
   push:
     paths:
@@ -19,11 +20,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-
-      - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.9'
 
       - name: Extract Android project
         run: unzip -q samyar-vpn-starter-v0.2.zip
