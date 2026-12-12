@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+.cxx/
+.externalNativeBuild/
+
+# Generated APKs and bundles
+*.apk
+*.aab
+
+# Local secrets and signing files
+*.jks
+*.keystore
+keystore.properties
