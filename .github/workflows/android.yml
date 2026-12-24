@@ -15,8 +15,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Extract app files
-        run: unzip -o app.zip -d .
+      - name: Extract updated app files
+        run: unzip -o Samyar_VPN_icon_updated.zip -d .
 
       - name: Set up Java
         uses: actions/setup-java@v5
